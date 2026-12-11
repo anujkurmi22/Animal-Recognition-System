@@ -154,7 +154,7 @@ No additional installation is required.
 
 ## Developer
 
-**Developed by:** Gaurav Kurmi
+**Developed by:** Anuj Kurmi
 
 ---
 
